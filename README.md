@@ -3,6 +3,10 @@
 * Git
 * Node.js 20+
 
+### Youtube video link for refernce:
+```sh
+https://www.youtube.com/watch?v=XeB5onaKnK4
+```
 ### Getting Started
 
 1. Install prerequisites.
