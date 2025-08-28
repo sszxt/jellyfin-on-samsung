@@ -3,10 +3,14 @@
 * Git
 * Node.js 20+
 
+---
 ### Youtube video link for refernce:
 ```sh
 https://www.youtube.com/watch?v=XeB5onaKnK4
 ```
+I highly recommend you to watch this youtube video and follow the guide below. (Content from the Official Repo)
+---
+
 ### Getting Started
 
 1. Install prerequisites.
@@ -15,15 +19,13 @@ https://www.youtube.com/watch?v=XeB5onaKnK4
    > If you have installation problems with the Tizen certificate, try creating a Samsung certificate. In this case, you will also need a Samsung account.
 4. Clone or download [Jellyfin Web repository](https://github.com/jellyfin/jellyfin-web).
 
-   > It is recommended that the web version match the server version.
-
    ```sh
    git clone -b release-10.10.z https://github.com/jellyfin/jellyfin-web.git
    ```
-   > Replace `release-10.10.z` with the name of the branch you want to build.
-
+   
    > You can also use `git checkout` to switch branches.
 5. Clone or download Jellyfin Tizen (this) repository.
+
    ```sh
    git clone https://github.com/jellyfin/jellyfin-tizen.git
    ```
@@ -103,4 +105,5 @@ tizen package -t wgt -o . -- .buildResult
    ```sh
    tizen install -n Jellyfin.wgt -t UE65NU7400
    ```
-   > Specify target with `-t` option. Use `sdb devices` to list them.
+   > Specify target with `-t` option (add your TV I'D in here). Use `sdb devices` to list them.
+
